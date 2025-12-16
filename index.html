@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Carta para el Niño Dios</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #f6d365, #fda085);
+            font-family: 'Georgia', serif;
+            overflow-x: hidden;
+        }
+
+        .carta {
+            max-width: 800px;
+            margin: 50px auto;
+            background: #fffaf0;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            border: 5px solid #d4af37;
+            position: relative;
+            z-index: 2;
+        }
+
+        .carta::before, .carta::after {
+            content: "✦";
+            font-size: 40px;
+            color: #d4af37;
+            position: absolute;
+        }
+
+        .carta::before {
+            top: 10px;
+            left: 20px;
+        }
+
+        .carta::after {
+            bottom: 10px;
+            right: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #b8860b;
+            margin-bottom: 30px;
+            font-size: 36px;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #333;
+            text-align: justify;
+        }
+
+        .firma {
+            margin-top: 40px;
+            text-align: right;
+            font-size: 20px;
+            color: #444;
+        }
+
+        .fecha {
+            margin-top: 10px;
+            text-align: right;
+            font-size: 16px;
+            color: #666;
+        }
+
+        .decoracion {
+            text-align: center;
+            font-size: 28px;
+            margin-top: 20px;
+            color: #d4af37;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 14px;
+            color: #777;
+        }
+
+        /* ❄️ NIEVE */
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: white;
+            font-size: 1em;
+            user-select: none;
+            pointer-events: none;
+            z-index: 1;
+            animation-name: fall;
+            animation-timing-function: linear;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-10px);
+            }
+            100% {
+                transform: translateY(110vh);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="carta">
+    <h1>✨ Carta para el Niño Dios ✨</h1>
+
+    <p>Querido Niño Dios:</p>
+
+    <p>
+        Hoy quiero escribirte esta carta con todo mi corazón, para agradecerte por la vida, por mi familia,
+        por todo lo que me has dado y por todas las bendiciones que recibo cada día. Gracias por cuidarme,
+        por darme fuerzas cuando las necesito y por enseñarme a ser mejor persona.
+    </p>
+
+    <p>
+        En esta Navidad te pido que llenes de paz y amor todos los hogares y a mi familia, que protejas
+        a quienes más lo necesitan y que nunca nos falte la fe.
+    </p>
+
+    <p>
+        Así como un día, cuando era niño, te pedía regalos, hoy vuelvo a hacerlo.
+        Lo hago con la misma ilusión, fe y alegría, y con la esperanza y la emoción
+        de que llegue el día más esperado: la Navidad, el día de tu nacimiento.
+    </p>
+
+    <p>
+        En esta ocasión quiero pedirte como regalo un casco de la marca <strong>FOX</strong> o
+        <strong>Alpinestars</strong>, de color blanco, y unos guantes de las mismas marcas,
+        de color negro.
+    </p>
+
+    <p>
+        Gracias por escucharme y por permitirme mantener viva la ilusión de cada Navidad.
+    </p>
+
+    <div class="firma">
+        Con mucho cariño,<br>
+        Sergio
+    </div>
+
+    <div class="fecha">
+        Fecha: 16/12/2025
+    </div>
+
+    <div class="decoracion">
+        ✨ 🎄 ⭐ ✨
+    </div>
+
+    <footer>
+        Hecho con amor 💛
+    </footer>
+</div>
+
+<script>
+    const snowflakes = 40;
+
+    for (let i = 0; i < snowflakes; i++) {
+        const snowflake = document.createElement("div");
+        snowflake.className = "snowflake";
+        snowflake.innerHTML = "❄";
+        snowflake.style.left = Math.random() * 100 + "vw";
+        snowflake.style.animationDuration = (5 + Math.random() * 5) + "s";
+        snowflake.style.opacity = Math.random();
+        snowflake.style.fontSize = (12 + Math.random() * 18) + "px";
+        document.body.appendChild(snowflake);
+    }
+</script>
+
+</body>
+</html>
+
